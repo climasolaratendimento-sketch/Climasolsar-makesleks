@@ -1,0 +1,8 @@
+{
+  "name": "Remix Clima Solar Climatizadores",
+  "description": "Clima Solar Climatizadores em Tangará da Serra – MT. Climatizadores evaporativos, comerciais, industriais, peças de reposição e acessórios para climatização.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

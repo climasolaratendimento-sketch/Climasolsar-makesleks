@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-clima-bg: #F4F7FB;
+  --color-clima-bg-secondary: #E8EFF7;
+  --color-clima-surface: #FFFFFF;
+  --color-clima-border: #DCE6F2;
+  --color-clima-title: #0B1F42;
+  --color-clima-text: #334155;
+  --color-clima-blue: #1A4BB8;
+  --color-clima-blue-bright: #2563EB;
+  --color-clima-blue-hover: #12378C;
+  --color-clima-violet: #6D28D9;
+  --color-clima-violet-soft: #F3EFFE;
+  --color-clima-success: #16A34A;
+  --color-clima-alert: #EA580C;
+  --color-clima-solar: #F7B519;
+  --color-clima-solar-soft: #FFF7DB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: rgba(26, 75, 184, 0.14);
+  }
+
+  body {
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-display);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *, *::before, *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
